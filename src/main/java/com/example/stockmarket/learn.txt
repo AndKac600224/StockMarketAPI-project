@@ -1,0 +1,9 @@
+---> DTO: wzory oficjalnych formularzy ktore klient wklada do koperty np. wniosek o kupno akcji
+---> Modele: grube księgi rachunkowe leżące w sejfie ~bazy danych
+---> REPO: straznik do sejfu z księgami (on ma klucz)
+---> Serwisy: osoby sterujące wszystkim - kierownicy
+---> Kontrolery: okienko podawcze na poczcie
+
+ResponseEntity.ok(dane) - wysyla koperte ze statusem 200 i JSON w środku
+ResponseEntity.badRequest().build() - wysyla pusta koperte z czerwona pieczatką (--->400)
+ResponseEntity.notFound().build() - wysyła pustą kopertę z pieczątką "BŁAD404"
